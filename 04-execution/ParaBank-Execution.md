@@ -1,6 +1,6 @@
 # ParaBank execution log
 
-**Run 01 · 16 December 2026 · 11:15–11:17 IST · Public checks complete, authenticated coverage pending**
+**Run 01 · 16 December 2026 · Public checks 11:15–11:17 IST and subsequent login attempt · Public checks complete, authenticated coverage pending**
 
 [Public demo](https://parabank.parasoft.com/parabank/index.htm) · Desktop Chrome · Default zoom restored for keyboard checks. Browser version, OS, exact viewport and application build were unavailable. Evidence consists of original browser captures of the relevant screen regions. Customer care entries are fictional and were never sent.
 
@@ -22,7 +22,8 @@
 | Case IDs | Count | Status | Reason |
 |---|---:|---|---|
 | TC-001–TC-015 | 15 | Not Run | Registration requires private credential entry. A blank submission does not establish individual field behavior. |
-| TC-016–TC-020 | 5 | Not Run | A registered customer or private credential input is needed. |
+| TC-016 | 1 | Not Run | [Sign-in rejected](../06-evidence/TC-016-blocked.jpg). A registered profile with valid credentials could not be confirmed. This attempt does not establish a product failure or a controlled negative test. |
+| TC-017–TC-020 | 4 | Not Run | A registered customer or private credential input is needed. |
 | TC-022–TC-030 | 9 | Not Run | Login variations need private credential entry and recovery requires controlled profiles. |
 | TC-032–TC-034 | 3 | Not Run | No registered baseline identity for comparison. |
 | TC-035–TC-040 | 6 | Not Run | No authenticated session to terminate. |

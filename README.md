@@ -14,7 +14,7 @@ A manual QA portfolio for the [ParaBank banking demo](https://parabank.parasoft.
 | [Case specifications](03-test-cases/ParaBank-Test-Cases.md) | Approved baseline with 150 manual procedures |
 | [Execution log](04-execution/ParaBank-Execution.md) | Actual results, evidence and reasons for incomplete cases |
 | [Defect register](05-bug-reports/Defect-Register.md) | Review of potential issues and reproduction criteria |
-| [Screenshots](06-evidence/) | Ten captures, including one partial observation |
+| [Screenshots](06-evidence/) | Eleven captures, including the blocked login and partial zoom check |
 | [Summary report](07-summary-report/Run-01-Summary.md) | Counts, coverage, release decision and next steps |
 
 ## Example of traceability
