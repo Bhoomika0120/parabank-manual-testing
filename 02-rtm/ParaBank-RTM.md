@@ -1,6 +1,6 @@
 # ParaBank requirements traceability matrix
 
-**PB-RTM-01 · Version 1.0 · 16 December 2026 · Bhoomika · Pending review**
+**PB-RTM-01 · Version 1.0 · 16 December 2026 · Bhoomika · Approved baseline**
 
 This matrix assigns 150 planned case IDs to 32 requirements. Each range includes both endpoints. The IDs reserve space for Phase 3. No cases have been executed. Execution and defect links remain pending.
 

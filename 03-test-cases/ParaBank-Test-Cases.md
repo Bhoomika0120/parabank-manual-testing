@@ -1,8 +1,8 @@
 # ParaBank manual test cases
 
-**Bhoomika · 16 December 2026 · Version 1.0 · Design review**
+**Bhoomika · 16 December 2026 · Version 1.0 · Approved design**
 
-150 cases across 32 requirements. Use the [test plan](../01-test-plan/ParaBank-Test-Plan.md) and [requirements matrix](../02-rtm/ParaBank-RTM.md) for scope, priorities and source decisions. Actual results are blank. All cases await the first execution cycle.
+150 cases across 32 requirements. Use the [test plan](../01-test-plan/ParaBank-Test-Plan.md) and [requirements matrix](../02-rtm/ParaBank-RTM.md) for scope, priorities and source decisions. This sheet preserves the pre-execution baseline. See the [execution log](../04-execution/ParaBank-Execution.md) for actual results and reasons.
 
 ## How to run the cases
 

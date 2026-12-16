@@ -1,6 +1,6 @@
 # ParaBank manual test plan
 
-**PB-TP-01 · Version 1.0 · 16 December 2026 · Bhoomika · Pending review**
+**PB-TP-01 · Version 1.0 · 16 December 2026 · Bhoomika · Approved baseline**
 
 ## Objective
 

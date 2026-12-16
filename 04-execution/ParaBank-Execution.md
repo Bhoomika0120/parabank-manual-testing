@@ -1,10 +1,10 @@
 # ParaBank execution log
 
-**Run 01 · 16 December 2026 · 11:15–11:17 IST · In progress**
+**Run 01 · 16 December 2026 · 11:15–11:17 IST · Public checks complete, authenticated coverage pending**
 
 [Public demo](https://parabank.parasoft.com/parabank/index.htm) · Desktop Chrome · Default zoom restored for keyboard checks. Browser version, OS, exact viewport and application build were unavailable. Evidence consists of original browser captures of the relevant screen regions. Customer care entries are fictional and were never sent.
 
-**8 Pass · 0 Fail · 142 Not Run** out of 150 at this checkpoint. See the [case specifications](../03-test-cases/ParaBank-Test-Cases.md) for procedures and data. Each range below includes both endpoints.
+**8 Pass · 0 Fail · 142 Not Run** out of 150 in this run. See the [case specifications](../03-test-cases/ParaBank-Test-Cases.md) for procedures and data. Each range below includes both endpoints.
 
 | Case | Requirement | Actual observation | Status | Evidence |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@
 
 ## Outstanding cases
 
-| Case IDs | Count | Status | Reason at checkpoint |
+| Case IDs | Count | Status | Reason |
 |---|---:|---|---|
 | TC-001–TC-015 | 15 | Not Run | Registration requires private credential entry. A blank submission does not establish individual field behavior. |
 | TC-016–TC-020 | 5 | Not Run | A registered customer or private credential input is needed. |
