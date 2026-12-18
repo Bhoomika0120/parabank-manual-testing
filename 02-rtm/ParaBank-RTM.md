@@ -2,7 +2,16 @@
 
 **PB-RTM-01 · Version 1.0 · 16 December 2026 · Bhoomika · Approved baseline**
 
-This matrix assigns 150 planned case IDs to 32 requirements. Each range includes both endpoints. The IDs reserve space for Phase 3. No cases have been executed. Execution and defect links remain pending.
+This matrix assigns 150 planned case IDs to 32 requirements. Each range includes both endpoints. [Run 01](../04-execution/ParaBank-Execution.md) recorded eight passes, no failures and 142 cases not run. The [defect register](../05-bug-reports/Defect-Register.md) explains the incomplete observations.
+
+| Requirement | Cases passed | Coverage |
+| --- | --- | --- |
+| PB-04 | TC-021 | 1 of 8 |
+| PB-06 | TC-031 | 1 of 4 |
+| PB-27 | TC-127 through TC-130 | 4 of 4 |
+| PB-28 | TC-131 and TC-133 | 2 of 5 |
+
+The other 28 requirements have no completed checks. See the [case specifications](../03-test-cases/ParaBank-Test-Cases.md) and [release assessment](../07-summary-report/Run-01-Summary.md).
 
 ## Reading the matrix
 

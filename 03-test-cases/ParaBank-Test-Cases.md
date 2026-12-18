@@ -2,7 +2,7 @@
 
 **Bhoomika · 16 December 2026 · Version 1.0 · Approved design**
 
-150 cases across 32 requirements. Use the [test plan](../01-test-plan/ParaBank-Test-Plan.md) and [requirements matrix](../02-rtm/ParaBank-RTM.md) for scope, priorities and source decisions. This sheet preserves the pre-execution baseline. See the [execution log](../04-execution/ParaBank-Execution.md) for actual results and reasons.
+150 cases across 32 requirements. Use the [test plan](../01-test-plan/ParaBank-Test-Plan.md) and [requirements matrix](../02-rtm/ParaBank-RTM.md) for scope, priorities and source decisions. The procedures retain their original scope. The final two columns show Run 01 outcomes. See the [execution log](../04-execution/ParaBank-Execution.md) for actual results and reasons.
 
 ## How to run the cases
 
@@ -78,7 +78,7 @@ Password entry is masked. Incomplete or incorrect credentials leave the visitor 
 | ID | Module | Requirement | Preconditions | Steps | Data | Expected | Priority | Actual | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | TC-020 | Login | PB-04 | Login open | Type a temporary password and inspect the field before submitting. Clear it. | Disposable test password | Characters are masked as entered. | P1 |  | Not Run |
-| TC-021 | Login | PB-04 | Login open | Submit with both fields empty. | Two empty fields | A validation message appears and no account controls become available. | P1 |  | Not Run |
+| TC-021 | Login | PB-04 | Login open | Submit with both fields empty. | Two empty fields | A validation message appears and no account controls become available. | P1 | Submitted the login form empty. The page requested a username and password and retained the signed-out panel. | Pass |
 | TC-022 | Login | PB-04 | Login open | Enter only the password and click Log In. | F password, empty username | Login is rejected and the missing username is indicated. | P1 |  | Not Run |
 | TC-023 | Login | PB-04 | Login open | Enter only the username and click Log In. | F username, empty password | Login is rejected and a password is requested. | P1 |  | Not Run |
 | TC-024 | Login | PB-04 | F signed out | Submit the registered username with a deliberately incorrect password once. | F and one altered character | An error appears without opening the overview or revealing the correct password. | P1 |  | Not Run |
@@ -102,7 +102,7 @@ Missing or mismatched identity details do not reveal account information.
 
 | ID | Module | Requirement | Preconditions | Steps | Data | Expected | Priority | Actual | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| TC-031 | Recovery | PB-06 | Lookup open | Submit the untouched form. | All fields empty | Required fields are flagged without showing recovery data. | P1 |  | Not Run |
+| TC-031 | Recovery | PB-06 | Lookup open | Submit the untouched form. | All fields empty | Required fields are flagged without showing recovery data. | P1 | Empty lookup showed seven required-field messages. No customer or recovery values appeared. | Pass |
 | TC-032 | Recovery | PB-06 | Lookup open | Enter all matching details except the last name. Submit. | F without last name | A last name error prevents disclosure. | P1 |  | Not Run |
 | TC-033 | Recovery | PB-06 | Lookup open | Submit matching values with one changed identity digit. | F with a different fictional SSN | The lookup does not reveal the account or credentials. | P1 |  | Not Run |
 | TC-034 | Recovery | PB-06 | Lookup open | Submit an incorrect postal code with the other matching details. | F with ZIP 00000 | The mismatched identity returns no recovery information. | P1 |  | Not Run |
@@ -351,10 +351,10 @@ The contact form presents usable name, email, phone and message fields that can 
 
 | ID | Module | Requirement | Preconditions | Steps | Data | Expected | Priority | Actual | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| TC-127 | Customer care | PB-27 | Home open | Select Contact Us. Tab to Name, enter a fictional full name and move onward. | Avery River | The Name field is labelled, reachable and retains the entered text. | P3 |  | Not Run |
-| TC-128 | Customer care | PB-27 | Customer care open | Move from Name to Email by keyboard and enter the address. Tab onward. | avery@example.test | Email is reachable and the address remains legible. | P3 |  | Not Run |
-| TC-129 | Customer care | PB-27 | Customer care open | Tab from Email to Phone and enter a fictional number. Move to Message. | 202-555-0136 | Phone retains the digits and focus advances to Message. | P3 |  | Not Run |
-| TC-130 | Customer care | PB-27 | Customer care open | Type two lines in Message. Tab to the send control and return with Shift+Tab. Leave without sending. | Line one then line two | The message retains its line break and focus returns without submission. | P3 |  | Not Run |
+| TC-127 | Customer care | PB-27 | Home open | Select Contact Us. Tab to Name, enter a fictional full name and move onward. | Avery River | The Name field is labelled, reachable and retains the entered text. | P3 | From Home, opened Contact Us. Five Tab presses from Username reached Name. Avery River remained after advancing. | Pass |
+| TC-128 | Customer care | PB-27 | Customer care open | Move from Name to Email by keyboard and enter the address. Tab onward. | avery@example.test | Email is reachable and the address remains legible. | P3 | Tab advanced from Name to Email. The full test address remained visible when focus moved to Phone. | Pass |
+| TC-129 | Customer care | PB-27 | Customer care open | Tab from Email to Phone and enter a fictional number. Move to Message. | 202-555-0136 | Phone retains the digits and focus advances to Message. | P3 | Phone retained 202-555-0136 when Tab advanced to Message. | Pass |
+| TC-130 | Customer care | PB-27 | Customer care open | Type two lines in Message. Tab to the send control and return with Shift+Tab. Leave without sending. | Line one then line two | The message retains its line break and focus returns without submission. | P3 | Tab reached Send to Customer Care. Shift+Tab returned to Message with both lines preserved. Left without sending. | Pass |
 
 ## Interface and compatibility
 
@@ -364,9 +364,9 @@ Internal links reach their named pages. Labels, focus indicators and validation 
 
 | ID | Module | Requirement | Preconditions | Steps | Data | Expected | Priority | Actual | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| TC-131 | UI and navigation | PB-28 | Signed-out homepage | Open About Us, then Home. Compare each heading with the link selected. | About Us and Home | The demo description opens and Home returns to the customer login page. | P2 |  | Not Run |
+| TC-131 | UI and navigation | PB-28 | Signed-out homepage | Open About Us, then Home. Compare each heading with the link selected. | About Us and Home | The demo description opens and Home returns to the customer login page. | P2 | About Us opened the demo description. Home restored Customer Login and the online services panel. | Pass |
 | TC-132 | UI and navigation | PB-28 | Site Map open and F signed in | Follow Accounts Overview and then Find Transactions. Read each page heading. | Two service links | Each link reaches its named page in the active session. | P2 |  | Not Run |
-| TC-133 | UI and navigation | PB-28 | Login panel visible | Use Tab and Shift+Tab through username, password and login controls. | Keyboard only, 100% zoom | Focus is visible, follows a logical order and can move backwards. | P2 |  | Not Run |
+| TC-133 | UI and navigation | PB-28 | Login panel visible | Use Tab and Shift+Tab through username, password and login controls. | Keyboard only, 100% zoom | Focus is visible, follows a logical order and can move backwards. | P2 | Tab moved from Username to Password to Log In. Shift+Tab reversed the order. All three showed a visible outline. | Pass |
 | TC-134 | UI and navigation | PB-28 | Registration open | Increase zoom to 200%, submit empty fields and inspect labels and errors. Restore zoom. | Desktop viewport at 200% | Required messages remain readable and do not overlap controls. | P2 |  | Not Run |
 | TC-135 | UI and navigation | PB-28 | A has a known posting | Open account activity at 100% and 150% zoom. Compare column headings and amounts. | A, reference T | Dates and amounts remain associated with the correct columns and no digits are clipped. | P2 |  | Not Run |
 
