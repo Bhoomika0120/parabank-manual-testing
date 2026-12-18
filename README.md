@@ -1,29 +1,24 @@
-# ParaBank manual testing
+# ParaBank | Banking workflow testing
 
-A manual QA portfolio for the [ParaBank banking demo](https://parabank.parasoft.com/parabank/index.htm). It covers customer access, accounts, payments, transaction history, loans and manual REST checks.
+**150 cases executed · 133 passed · 17 failed · 32 requirements covered**
 
-**Run 01 · Hold release**
+The release recommendation is **hold**. A transfer changed the stored balance by 0.001 while the receipt showed $0.00. The account overview then stopped loading. The same behaviour appeared with three separate account pairs.
 
-8 passed, 0 failed and 142 not run out of 150 planned cases. Execution covered public pages only. Authenticated transactions and API responses remain unverified.
+[Release assessment](07-summary-report/Run-02-Summary.md) · [Case results CSV](04-execution/Run-02.csv) · [Findings](05-bug-reports/Defect-Register.md)
 
-Only 2 of 107 critical (P1) checks passed. Without a verified customer account, the run could not establish whether transfers post correctly. The next priority is to compare one transfer with both account balances and both transaction histories.
+## What the checks covered
 
-[Review the release decision](07-summary-report/Run-01-Summary.md) · [Inspect the execution evidence](04-execution/ParaBank-Execution.md)
+The project follows fictional customers from registration to account opening, transfers, bill payments, transaction search and loan applications. The checks compare the customer-facing result with account activity, database balances and REST responses.
 
-## Project files
-
-| Document | What to review |
+| Question | Evidence |
 |---|---|
-| [Test plan](01-test-plan/ParaBank-Test-Plan.md) | Scope, setup, test data and release criteria |
-| [Traceability matrix](02-rtm/ParaBank-RTM.md) | 32 requirements and their case ranges |
-| [Case specifications](03-test-cases/ParaBank-Test-Cases.md) | 150 manual procedures with Run 01 outcomes |
-| [Execution log](04-execution/ParaBank-Execution.md) | Actual results, evidence and reasons for incomplete cases |
-| [Defect register](05-bug-reports/Defect-Register.md) | Review of potential issues and reproduction criteria |
-| [Screenshots](06-evidence/) | Eleven captures, including the blocked login and partial zoom check |
-| [Summary report](07-summary-report/Run-01-Summary.md) | Counts, coverage, release decision and next steps |
+| Did the ledger and receipt agree? | [TC-079 posting and overview observations](04-execution/ParaBank-Execution.md) |
+| Did the loan meet the configured minimum? | [TC-120 decision and boundary review](05-bug-reports/Defect-Register.md) |
+| What was tested for each requirement? | [Traceability matrix](02-rtm/ParaBank-RTM.md) and [150 case specifications](03-test-cases/ParaBank-Test-Cases.md) |
+| How was the run conducted? | [Execution log](04-execution/ParaBank-Execution.md) and [test plan](01-test-plan/ParaBank-Test-Plan.md) |
 
-## Example of traceability
+## Scope
 
-PB-06 covers incomplete or mismatched recovery details. For TC-031, submitting a blank lookup returned seven field errors without revealing recovery information. [View the observed result](06-evidence/TC-031.jpg). The other three cases for this requirement still need a controlled test profile.
+Run 02 used an isolated ParaBank 6.0.0-SNAPSHOT deployment with synthetic records. A Playwright harness executed the manual case designs using Chromium and Firefox, with HTTP and SQL checks. CSS zoom was used for layout checks. The findings describe this environment and its acceptance criteria. They do not certify the public demo.
 
-The execution log is the source of truth for results. The case sheet includes the eight observed results. The remaining 142 cases are marked Not Run.
+[Earlier public demo assessment](07-summary-report/Run-01-Summary.md)

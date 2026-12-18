@@ -2,6 +2,8 @@
 
 **PB-TP-01 · Version 1.0 · 16 December 2026 · Bhoomika · Approved baseline**
 
+[Completed Run 02 and environment notes](../04-execution/ParaBank-Execution.md) · [Results](../07-summary-report/Run-02-Summary.md)
+
 ## Objective
 
 Determine whether a customer can access a demo account, move money once, and reconcile the resulting balances and transaction records across the website and REST service. Give the highest priority to incorrect postings, misleading confirmations and access after logout.
@@ -50,7 +52,7 @@ Use the [site map](https://parabank.parasoft.com/parabank/sitemap.htm), public f
 
 Begin formal execution after the plan, matrix and case set are approved, every case has an expected result, and evidence storage is ready. Confirm the site loads and fictional data is available. Require a working login and sufficient account balances for dependent flows. Confirm browser and API access separately.
 
-Pause affected checks if data resets, login fails, responses become inconsistent or the environment becomes unavailable. Preserve evidence, run independent checks and mark blocked cases **Not Run** with a specific reason. Resume after confirming availability, recreating data as needed and recording fresh starting balances. Never reset the shared environment.
+Pause affected checks if data resets, login fails, responses become inconsistent or the environment becomes unavailable. Preserve evidence, run independent checks and mark blocked cases **Blocked** with a specific reason. Resume after confirming availability, recreating data as needed and recording fresh starting balances. Never reset the shared environment.
 
 ## Risks and controls
 
@@ -65,7 +67,7 @@ Pause affected checks if data resets, login fails, responses become inconsistent
 
 ## Results and defects
 
-Use **Pass** when all expected checks match, **Fail** for an observed mismatch against an established expectation and **Not Run** when completion is impossible. Record partial observations and the reason for every incomplete case. Keep each attempt, including retests. Use the latest reviewed outcome per unique case in the summary.
+Use **Pass** when all expected checks match, **Fail** for an observed mismatch against an established expectation and **Blocked** when completion is impossible. Record partial observations and the reason for every incomplete case. Keep each attempt, including retests. Use the latest reviewed outcome per unique case in the summary.
 
 For each suspected defect, repeat the original observation twice from equivalent starting conditions. Record both attempts. Report confirmed defects with linked IDs, steps, data, expected and actual behavior, severity, priority, environment and screenshots. Retain intermittent observations separately if both repeats do not confirm them. A failed case remains visible even without a confirmed defect.
 
@@ -73,7 +75,7 @@ Severity describes impact. Critical covers incorrect movement of funds or loss o
 
 ## Exit criteria and recommendation
 
-Close the cycle when every planned ID has a recorded outcome, all failures have evidence and a disposition, and each gap has a reason. Reconcile Pass + Fail + Not Run to 150 unless the baseline changes with approval. Count distinct confirmed defect IDs by severity.
+Close the cycle when every planned ID has a recorded outcome, all failures have evidence and a disposition, and each gap has a reason. Reconcile Pass + Fail + Blocked to 150 unless the baseline changes with approval. Count distinct confirmed defect IDs by severity.
 
 - Execution coverage = completed cases (Pass + Fail) divided by planned cases.
 - Pass rate = Pass divided by completed cases. Report N/A if none ran.
