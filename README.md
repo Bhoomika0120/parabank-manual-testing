@@ -1,6 +1,6 @@
 # ParaBank | Banking workflow testing
 
-**150 cases executed · 133 passed · 17 failed · 32 requirements covered**
+**Test execution complete** · 150 of 150 cases executed on a local build · 133 passed · 17 failed · 32 requirements covered
 
 The release recommendation is **hold**. A transfer changed the stored balance by 0.001 while the receipt showed $0.00. The account overview then stopped loading. The same behaviour appeared with three separate account pairs.
 
